@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXOPET | Banho, tosa e cuidado para seu pet em Horizontina - RS</title>
+    <meta name="description" content="NEXOPET Pet Shop em Horizontina - RS. Banho, tosa terapêutica, estética animal e produtos selecionados. Atendimento humanizado para o seu pet.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "PetStore",
+      "name": "NEXOPET Pet Shop",
+      "image": "assets/logo.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Av. Tucunduva, 583, Sl 1",
+        "addressLocality": "Horizontina",
+        "addressRegion": "RS",
+        "postalCode": "98920-000"
+      },
+      "telephone": "+5555997168822"
+    }
+    </script>
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container nav-container">
+            <a href="#inicio" class="brand">
+                <img src="assets/logo.jpg" alt="NEXOPET" class="brand-logo" width="44" height="44">
+                <div class="brand-name">
+                    <span class="brand-title">NEXOPET</span>
+                    <span class="brand-sub">Pet shop</span>
+                </div>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Principal">
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#unidade">Onde estamos</a>
+                <a href="https://wa.me/555597168822" class="btn btn-primary btn-sm">Agendar</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+        <nav class="mobile-nav" aria-label="Mobile" hidden>
+            <a href="#inicio">Início</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#unidade">Onde estamos</a>
+            <a href="https://wa.me/555597168822" class="btn btn-primary btn-sm">Agendar pelo WhatsApp</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="inicio" class="hero-section">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <div class="status-badge" id="shop-status">
+                        <span class="dot" aria-hidden="true"></span>
+                        <span class="status-text">Carregando status...</span>
+                    </div>
+                    <h1 class="hero-title">O cuidado que o seu pet merece, em Horizontina.</h1>
+                    <p class="hero-sub">Banho, tosa terapêutica e estética animal com atendimento humanizado. Produtos selecionados para quem você ama.</p>
+
+                    <div class="hero-actions">
+                        <a href="https://wa.me/555597168822" class="btn btn-primary btn-lg">
+                            <i data-lucide="message-square"></i> Agendar pelo WhatsApp
+                        </a>
+                        <a href="#galeria" class="btn btn-secondary btn-lg">
+                            Ver galeria
+                        </a>
+                    </div>
+
+                    <div class="rating-box">
+                        <div class="stars" aria-label="5 estrelas">
+                            <i data-lucide="star"></i>
+                            <i data-lucide="star"></i>
+                            <i data-lucide="star"></i>
+                            <i data-lucide="star"></i>
+                            <i data-lucide="star"></i>
+                        </div>
+                        <p><strong>5,0</strong> no Google · 14 avaliações</p>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="main-photo-wrapper">
+                        <img src="assets/pet3.jpg" alt="Pet cuidado na NEXOPET" class="main-hero-img" width="600" height="750" fetchpriority="high">
+                        <div class="floating-card c1">
+                            <i data-lucide="heart"></i>
+                            <span>Cuidado dedicado</span>
+                        </div>
+                        <div class="floating-card c2">
+                            <i data-lucide="shield-check"></i>
+                            <span>Ambiente seguro</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features -->
+        <section class="features">
+            <div class="container features-grid">
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="scissors"></i></div>
+                    <h3>Tosa especializada</h3>
+                    <p>Técnicas para cada raça e tipo de pelagem.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="droplets"></i></div>
+                    <h3>Banho relaxante</h3>
+                    <p>Produtos selecionados e água na temperatura ideal.</p>
+                </div>
+                <div class="feature-item">
+                    <div class="icon-circle"><i data-lucide="shopping-bag"></i></div>
+                    <h3>Acessórios e saúde</h3>
+                    <p>Rações selecionadas e acessórios para o dia a dia.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeria -->
+        <section id="galeria" class="gallery-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="sub">Dia a dia</span>
+                    <h2>Fotos do atendimento</h2>
+                    <p>Veja como cuidamos dos pets que passam por aqui.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="assets/pet1.jpg" alt="Ambiente da NEXOPET" loading="lazy" width="400" height="280">
+                        <div class="overlay"><span>Loja física</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/pet2.jpg" alt="Cuidados com pet" loading="lazy" width="400" height="280">
+                        <div class="overlay"><span>Estética pet</span></div>
+                    </div>
+                    <div class="gallery-item large">
+                        <img src="assets/pet3.jpg" alt="Pet feliz na NEXOPET" loading="lazy" width="800" height="560">
+                        <div class="overlay"><span>Carinho e respeito</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/pet4.jpg" alt="Detalhes do pet shop" loading="lazy" width="400" height="280">
+                        <div class="overlay"><span>Detalhes</span></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="assets/pet5.jpg" alt="Produtos e acessórios" loading="lazy" width="400" height="280">
+                        <div class="overlay"><span>Produtos</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Serviços -->
+        <section id="servicos" class="services-section">
+            <div class="container">
+                <div class="service-card-main">
+                    <div class="service-info">
+                        <h2>Nossos serviços</h2>
+                        <p>Banho, tosa e cuidados que vão além do básico.</p>
+
+                        <ul class="service-list">
+                            <li><i data-lucide="check"></i> Banho com hidratação</li>
+                            <li><i data-lucide="check"></i> Tosa na máquina e tesoura</li>
+                            <li><i data-lucide="check"></i> Tosa higiênica e corte de unhas</li>
+                            <li><i data-lucide="check"></i> Limpeza de ouvidos</li>
+                            <li><i data-lucide="check"></i> Consultoria em nutrição</li>
+                        </ul>
+
+                        <a href="https://wa.me/555597168822" class="btn btn-primary">Fazer um orçamento</a>
+                    </div>
+                    <div class="service-image">
+                        <img src="assets/pet2.jpg" alt="Serviços NEXOPET" loading="lazy" width="600" height="400">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Depoimento -->
+        <section class="testimonials">
+            <div class="container">
+                <div class="testimonial-slider">
+                    <figure class="testimonial-item">
+                        <blockquote>“Atendimento, ambiente, serviços, profissionais… tudo em alto nível. Recomendo muito!”</blockquote>
+                        <figcaption>— Avaliação no Google</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Unidade -->
+        <section id="unidade" class="location-section">
+            <div class="container location-grid">
+                <div class="map-box">
+                    <iframe
+                        src="https://www.google.com/maps?q=Av.+Tucunduva,+583,+Horizontina+-+RS&output=embed"
+                        title="Mapa NEXOPET"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+                <div class="location-details">
+                    <h2>Onde estamos</h2>
+                    <p>Estamos no centro de Horizontina, prontos para receber você e seu pet.</p>
+
+                    <div class="info-group">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <strong>Endereço</strong>
+                            <p>Av. Tucunduva, 583 - Sl 1 - Centro<br>Horizontina - RS, 98920-000</p>
+                        </div>
+                    </div>
+
+                    <div class="info-group">
+                        <i data-lucide="clock"></i>
+                        <div>
+                            <strong>Horários</strong>
+                            <p>Seg a sex: 07:45 às 12:00 e 13:15 às 18:00<br>Sáb: 07:45 às 12:00</p>
+                        </div>
+                    </div>
+
+                    <a href="https://www.google.com/maps/search/?api=1&query=Av.+Tucunduva,+583,+Horizontina+-+RS" target="_blank" rel="noopener" class="btn btn-secondary">
+                        Abrir no Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h2>NEXOPET</h2>
+                <p>O padrão de cuidado que seu pet merece.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com/nexopet.np" aria-label="Instagram" target="_blank" rel="noopener">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="https://facebook.com/nexopet" aria-label="Facebook" target="_blank" rel="noopener">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="https://wa.me/555597168822" aria-label="WhatsApp" target="_blank" rel="noopener">
+                        <i data-lucide="message-circle"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Links</h4>
+                <a href="#inicio">Início</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#galeria">Galeria</a>
+                <a href="#unidade">Onde estamos</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contato</h4>
+                <p>(55) 99716-8822</p>
+                <p>nexopet2018@gmail.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+            <p>&copy; 2026 NEXOPET Pet Shop · CNPJ 62.357.891/0001-95</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating -->
+    <a href="https://wa.me/555597168822" class="whatsapp-btn" aria-label="Agendar pelo WhatsApp">
+        <i data-lucide="message-circle"></i>
+    </a>
+
+    <script src="script.js"></script>
+    <script>
+        lucide.createIcons({ attrs: { width: 18, height: 18, 'stroke-width': 1.5 } });
+    </script>
+</body>
+</html>
