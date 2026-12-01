@@ -112,10 +112,6 @@ main {
     display: block;
 }
 
-section[id] {
-    scroll-margin-top: calc(var(--header-h) + 20px);
-}
-
 .icon-sprite {
     position: absolute;
     width: 0;

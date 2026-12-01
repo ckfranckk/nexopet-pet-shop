@@ -199,10 +199,14 @@ document.addEventListener('DOMContentLoaded', () => {
     /* ---------- Navegação ativa ---------- */
     const navLinks = Array.from(document.querySelectorAll('.desktop-nav a[href^="#"], .mobile-nav a[href^="#"]'));
     const navSections = Array.from(document.querySelectorAll('main section[id]')).filter((section) =>
-        navLinks.some((link) => link.getAttribute('href') === `#${section.id}`)
+        section.id === 'inicio' || navLinks.some((link) => link.getAttribute('href') === `#${section.id}`)
     );
 
-    if ('IntersectionObserver' in window && navSections.length > 0) {
+    if (navSections.length > 0) {
+        const clearActive = () => {
+            navLinks.forEach((link) => link.removeAttribute('aria-current'));
+        };
+
         const setActive = (id) => {
             navLinks.forEach((link) => {
                 if (link.getAttribute('href') === `#${id}`) {
@@ -213,12 +217,54 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         };
 
-        const sectionObserver = new IntersectionObserver((entries) => {
-            entries.forEach((entry) => {
-                if (entry.isIntersecting) setActive(entry.target.id);
-            });
-        }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+        const updateActiveSection = () => {
+            const threshold = 220;
+            let current = null;
 
-        navSections.forEach((section) => sectionObserver.observe(section));
+            for (const section of navSections) {
+                if (section.getBoundingClientRect().top <= threshold) {
+                    current = section;
+                }
+            }
+
+            if (!current || current.id === 'inicio') {
+                clearActive();
+            } else {
+                setActive(current.id);
+            }
+        };
+
+        let scrollFrame = 0;
+        const onScroll = () => {
+            if (scrollFrame) return;
+            scrollFrame = window.requestAnimationFrame(() => {
+                scrollFrame = 0;
+                updateActiveSection();
+            });
+        };
+
+        window.addEventListener('scroll', onScroll, { passive: true });
+        window.addEventListener('scrollend', updateActiveSection);
+        window.addEventListener('resize', updateActiveSection);
+        window.addEventListener('hashchange', updateActiveSection);
+
+        navLinks.forEach((link) => {
+            link.addEventListener('click', () => {
+                const href = link.getAttribute('href') || '';
+                if (!href.startsWith('#')) return;
+                const id = href.slice(1);
+                if (id === 'inicio') {
+                    clearActive();
+                } else {
+                    setActive(id);
+                }
+            });
+        });
+
+        document.querySelectorAll('a[href="#inicio"]').forEach((link) => {
+            link.addEventListener('click', clearActive);
+        });
+
+        updateActiveSection();
     }
 });
