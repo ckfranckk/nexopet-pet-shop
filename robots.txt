@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nexopet.np/sitemap.xml
+Sitemap: https://ckfranckk.github.io/nexopet-pet-shop/sitemap.xml

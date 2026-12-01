@@ -3,111 +3,252 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>NEXOPET | Banho, tosa e cuidado para seu pet em Horizontina - RS</title>
-    <meta name="description" content="NEXOPET Pet Shop em Horizontina - RS. Banho, tosa terapêutica, estética animal e produtos selecionados. Atendimento humanizado para o seu pet.">
 
-    <!-- Google Fonts -->
+    <title>NEXOPET | Banho, tosa e pet shop em Horizontina - RS</title>
+    <meta name="description" content="Pet shop em Horizontina - RS. Banho e tosa tradicional, personalizada e terapêutica, estética animal especializada e loja de rações, petiscos e acessórios.">
+    <meta name="author" content="NEXOPET Pet Shop">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#eb5d1b">
+
+    <link rel="canonical" href="https://ckfranckk.github.io/nexopet-pet-shop/">
+
+    <!-- Open Graph / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="NEXOPET Pet Shop">
+    <meta property="og:url" content="https://ckfranckk.github.io/nexopet-pet-shop/">
+    <meta property="og:title" content="NEXOPET | Banho, tosa e pet shop em Horizontina - RS">
+    <meta property="og:description" content="Banho e tosa tradicional, personalizada e terapêutica, estética animal especializada e loja completa em Horizontina - RS.">
+    <meta property="og:image" content="https://ckfranckk.github.io/nexopet-pet-shop/assets/og-image.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="NEXOPET Pet Shop em Horizontina - RS">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="NEXOPET | Banho, tosa e pet shop em Horizontina - RS">
+    <meta name="twitter:description" content="Banho e tosa tradicional, personalizada e terapêutica, estética animal especializada e loja completa em Horizontina - RS.">
+    <meta name="twitter:image" content="https://ckfranckk.github.io/nexopet-pet-shop/assets/og-image.jpg">
+
+    <!-- Ícones -->
+    <link rel="icon" href="assets/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="assets/favicon-32.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.webmanifest">
+
+    <!-- Fontes -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Imagem principal (LCP) -->
+    <link rel="preload" as="image" href="assets/hero-pet.webp" imagesrcset="assets/hero-pet-640.webp 640w, assets/hero-pet.webp 900w" imagesizes="(max-width: 860px) 88vw, 500px" fetchpriority="high">
 
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <script>document.documentElement.classList.add('js');</script>
+    <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}</style></noscript>
 
-    <!-- Schema.org -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "PetStore",
+      "@id": "https://ckfranckk.github.io/nexopet-pet-shop/#petstore",
       "name": "NEXOPET Pet Shop",
-      "image": "assets/logo.jpg",
+      "alternateName": "NEXOPET | Pet Shop | Horizontina RS",
+      "slogan": "O elo entre você e seu melhor amigo.",
+      "description": "Pet shop em Horizontina - RS com banho e tosa tradicional, personalizada e terapêutica, estética animal especializada e loja de rações, petiscos, brinquedos, acessórios e higiene.",
+      "url": "https://ckfranckk.github.io/nexopet-pet-shop/",
+      "telephone": "+5555997168822",
+      "email": "nexopet2018@gmail.com",
+      "image": [
+        "https://ckfranckk.github.io/nexopet-pet-shop/assets/storefront.webp",
+        "https://ckfranckk.github.io/nexopet-pet-shop/assets/og-image.jpg"
+      ],
+      "logo": "https://ckfranckk.github.io/nexopet-pet-shop/assets/logo.jpg",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Av. Tucunduva, 583, Sl 1",
         "addressLocality": "Horizontina",
         "addressRegion": "RS",
-        "postalCode": "98920-000"
+        "postalCode": "98920-000",
+        "addressCountry": "BR"
       },
-      "telephone": "+5555997168822"
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -27.6284774,
+        "longitude": -54.3050759
+      },
+      "hasMap": "https://www.google.com/maps?cid=3205705850624771484",
+      "sameAs": [
+        "https://www.instagram.com/nexopet.np/",
+        "https://www.facebook.com/nexopet/"
+      ],
+      "areaServed": {
+        "@type": "City",
+        "name": "Horizontina"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "07:45",
+          "closes": "12:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "13:15",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "07:45",
+          "closes": "12:00"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": 5.0,
+        "bestRating": 5,
+        "reviewCount": 15
+      },
+      "review": [
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Maiara" },
+          "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5 },
+          "reviewBody": "Atendimento, ambiente, serviços, profissionais… tudo em alto nível."
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Victor Xavier" },
+          "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5 },
+          "reviewBody": "Muito bom atendimento, e ótimo banho e tosa 👏🏻👏🏻👏🏻👏🏻"
+        },
+        {
+          "@type": "Review",
+          "author": { "@type": "Person", "name": "Eduardo Greuel" },
+          "reviewRating": { "@type": "Rating", "ratingValue": 5, "bestRating": 5 },
+          "reviewBody": "Lugar incrível, os responsáveis tem todo respeito e cuidado com os pets."
+        }
+      ]
     }
     </script>
 </head>
 <body>
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+        <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24" fill="currentColor"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+        <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+        <symbol id="i-scissors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><path d="M8.12 8.12 12 12"/><path d="M20 4 8.12 15.88"/><circle cx="6" cy="18" r="3"/><path d="M14.8 14.8 20 20"/></symbol>
+        <symbol id="i-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.287 1.288L3 12l5.8 1.9a2 2 0 0 1 1.288 1.287L12 21l1.9-5.8a2 2 0 0 1 1.287-1.288L21 12l-5.8-1.9a2 2 0 0 1-1.288-1.287Z"/></symbol>
+        <symbol id="i-bag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol>
+        <symbol id="i-package" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+        <symbol id="i-bone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 10c.7-.7 1.69 0 2.5 0a2.5 2.5 0 1 0 0-5 .5.5 0 0 1-.5-.5 2.5 2.5 0 1 0-5 0c0 .81.7 1.8 0 2.5l-7 7c-.7.7-1.69 0-2.5 0a2.5 2.5 0 0 0 0 5c.28 0 .5.22.5.5a2.5 2.5 0 1 0 5 0c0-.81-.7-1.8 0-2.5Z"/></symbol>
+        <symbol id="i-ball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></symbol>
+        <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"/><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"/></symbol>
+        <symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></symbol>
+        <symbol id="i-facebook" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+        <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+        <symbol id="i-paw" viewBox="0 0 24 24" fill="currentColor"><circle cx="5.5" cy="9.5" r="1.9"/><circle cx="9.5" cy="5.8" r="1.9"/><circle cx="14.5" cy="5.8" r="1.9"/><circle cx="18.5" cy="9.5" r="1.9"/><path d="M12 11c-2.9 0-5.2 1.9-5.2 4.2 0 1.7 1.3 2.9 2.9 2.9.9 0 1.5-.3 2.3-.3s1.4.3 2.3.3c1.6 0 2.9-1.2 2.9-2.9 0-2.3-2.3-4.2-5.2-4.2Z"/></symbol>
+    </svg>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
     <header class="main-header">
         <div class="container nav-container">
-            <a href="#inicio" class="brand">
-                <img src="assets/logo.jpg" alt="NEXOPET" class="brand-logo" width="44" height="44">
-                <div class="brand-name">
+            <a href="#inicio" class="brand" aria-label="NEXOPET Pet Shop — início">
+                <img src="assets/logo.jpg" alt="" class="brand-logo" width="44" height="44">
+                <span class="brand-name">
                     <span class="brand-title">NEXOPET</span>
                     <span class="brand-sub">Pet shop</span>
-                </div>
+                </span>
             </a>
 
-            <nav class="desktop-nav" aria-label="Principal">
-                <a href="#inicio">Início</a>
+            <nav class="desktop-nav" aria-label="Navegação principal">
+                <a href="#sobre">Sobre</a>
                 <a href="#servicos">Serviços</a>
                 <a href="#galeria">Galeria</a>
                 <a href="#unidade">Onde estamos</a>
-                <a href="https://wa.me/555597168822" class="btn btn-primary btn-sm">Agendar</a>
+                <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEXOPET%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn btn-primary btn-sm" target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                    Agendar
+                </a>
             </nav>
 
-            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
-                <i data-lucide="menu"></i>
+            <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+                <svg class="icon icon-menu" aria-hidden="true"><use href="#i-menu"/></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="#i-close"/></svg>
             </button>
         </div>
-        <nav class="mobile-nav" aria-label="Mobile" hidden>
-            <a href="#inicio">Início</a>
+
+        <nav class="mobile-nav" id="menu-mobile" aria-label="Navegação móvel" hidden>
+            <a href="#sobre">Sobre</a>
             <a href="#servicos">Serviços</a>
             <a href="#galeria">Galeria</a>
             <a href="#unidade">Onde estamos</a>
-            <a href="https://wa.me/555597168822" class="btn btn-primary btn-sm">Agendar pelo WhatsApp</a>
+            <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEXOPET%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn btn-primary" target="_blank" rel="noopener">
+                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                Agendar pelo WhatsApp
+            </a>
         </nav>
     </header>
 
-    <main>
-        <!-- Hero Section -->
+    <main id="conteudo" tabindex="-1">
         <section id="inicio" class="hero-section">
             <div class="container hero-grid">
                 <div class="hero-content">
-                    <div class="status-badge" id="shop-status">
+                    <div class="status-badge" id="shop-status" role="status" aria-live="polite">
                         <span class="dot" aria-hidden="true"></span>
-                        <span class="status-text">Carregando status...</span>
+                        <span class="status-text">Atendimento de segunda a sábado</span>
                     </div>
+
                     <h1 class="hero-title">O cuidado que o seu pet merece, em Horizontina.</h1>
-                    <p class="hero-sub">Banho, tosa terapêutica e estética animal com atendimento humanizado. Produtos selecionados para quem você ama.</p>
+                    <p class="hero-sub">Banho e tosa tradicional, personalizada e terapêutica, estética animal especializada e uma loja completa de rações, petiscos e acessórios.</p>
 
                     <div class="hero-actions">
-                        <a href="https://wa.me/555597168822" class="btn btn-primary btn-lg">
-                            <i data-lucide="message-square"></i> Agendar pelo WhatsApp
+                        <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEXOPET%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn btn-primary btn-lg" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                            Agendar pelo WhatsApp
                         </a>
-                        <a href="#galeria" class="btn btn-secondary btn-lg">
-                            Ver galeria
-                        </a>
+                        <a href="#sobre" class="btn btn-secondary btn-lg">Conhecer a NEXOPET</a>
                     </div>
 
-                    <div class="rating-box">
-                        <div class="stars" aria-label="5 estrelas">
-                            <i data-lucide="star"></i>
-                            <i data-lucide="star"></i>
-                            <i data-lucide="star"></i>
-                            <i data-lucide="star"></i>
-                            <i data-lucide="star"></i>
-                        </div>
-                        <p><strong>5,0</strong> no Google · 14 avaliações</p>
-                    </div>
+                    <a class="rating-box" href="https://www.google.com/maps?cid=3205705850624771484" target="_blank" rel="noopener" aria-label="5,0 no Google, 15 avaliações — abrir no Google Maps">
+                        <span class="stars" role="img" aria-label="5 de 5 estrelas">
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                        </span>
+                        <span><strong>5,0</strong> no Google · 15 avaliações</span>
+                    </a>
                 </div>
+
                 <div class="hero-visual">
                     <div class="main-photo-wrapper">
-                        <img src="assets/pet3.jpg" alt="Pet cuidado na NEXOPET" class="main-hero-img" width="600" height="750" fetchpriority="high">
+                        <img src="assets/hero-pet.webp"
+                             srcset="assets/hero-pet-640.webp 640w, assets/hero-pet.webp 900w"
+                             sizes="(max-width: 860px) 88vw, 500px"
+                             alt="Cachorro alaranjado sorrindo durante o atendimento na NEXOPET"
+                             class="main-hero-img" width="900" height="1126" fetchpriority="high" decoding="async">
                         <div class="floating-card c1">
-                            <i data-lucide="heart"></i>
+                            <svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>
                             <span>Cuidado dedicado</span>
                         </div>
                         <div class="floating-card c2">
-                            <i data-lucide="shield-check"></i>
+                            <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
                             <span>Ambiente seguro</span>
                         </div>
                     </div>
@@ -115,132 +256,394 @@
             </div>
         </section>
 
-        <!-- Features -->
-        <section class="features">
-            <div class="container features-grid">
-                <div class="feature-item">
-                    <div class="icon-circle"><i data-lucide="scissors"></i></div>
-                    <h3>Tosa especializada</h3>
-                    <p>Técnicas para cada raça e tipo de pelagem.</p>
+        <section class="features" aria-labelledby="diferenciais-title">
+            <div class="container">
+                <div class="section-header features-header" data-reveal>
+                    <span class="sub">Por que a NEXOPET</span>
+                    <h2 id="diferenciais-title">Cuidado de verdade, perto de você.</h2>
                 </div>
-                <div class="feature-item">
-                    <div class="icon-circle"><i data-lucide="droplets"></i></div>
-                    <h3>Banho relaxante</h3>
-                    <p>Produtos selecionados e água na temperatura ideal.</p>
-                </div>
-                <div class="feature-item">
-                    <div class="icon-circle"><i data-lucide="shopping-bag"></i></div>
-                    <h3>Acessórios e saúde</h3>
-                    <p>Rações selecionadas e acessórios para o dia a dia.</p>
+
+                <div class="features-grid">
+                    <article class="feature-item" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg></div>
+                        <h3>5,0 no Google</h3>
+                        <p>15 avaliações de tutores que já confiaram no nosso cuidado.</p>
+                    </article>
+                    <article class="feature-item" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></div>
+                        <h3>Estética especializada</h3>
+                        <p>Banho e tosa tradicional, personalizada e terapêutica.</p>
+                    </article>
+                    <article class="feature-item" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></div>
+                        <h3>Loja completa</h3>
+                        <p>Rações, petiscos, brinquedos, acessórios e itens de higiene.</p>
+                    </article>
+                    <article class="feature-item" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+                        <h3>No Centro</h3>
+                        <p>Av. Tucunduva, 583 — fácil de chegar em Horizontina.</p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <!-- Galeria -->
-        <section id="galeria" class="gallery-section">
+        <section id="sobre" class="about-section" aria-labelledby="sobre-title">
+            <div class="container about-grid">
+                <div class="about-media" data-reveal>
+                    <div class="about-photo">
+                        <img src="assets/storefront.webp"
+                             srcset="assets/storefront-640.webp 640w, assets/storefront.webp 900w"
+                             sizes="(max-width: 860px) 92vw, 470px"
+                             alt="Fachada da NEXOPET na Av. Tucunduva, 583, no Centro de Horizontina"
+                             width="900" height="1126" loading="lazy" decoding="async">
+                        <div class="about-badge">
+                            <strong>5,0</strong>
+                            <span class="stars" role="img" aria-label="5 de 5 estrelas">
+                                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                                <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            </span>
+                            <span>15 avaliações no Google</span>
+                        </div>
+                    </div>
+                    <p class="photo-caption">Nossa loja na Av. Tucunduva, 583 — Centro de Horizontina.</p>
+                </div>
+
+                <div class="about-content" data-reveal>
+                    <div class="section-header">
+                        <span class="sub">Sobre a NEXOPET</span>
+                        <h2 id="sobre-title">Uma nova forma de cuidar do seu pet chegou em Horizontina.</h2>
+                    </div>
+
+                    <p class="about-text">A NEXOPET reúne estética animal especializada e uma loja completa no coração da cidade. Do banho à tosa, cada atendimento é feito com respeito e cuidado — o que os tutores destacam nas avaliações.</p>
+
+                    <ul class="check-list">
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Banho e tosa tradicional, personalizada e terapêutica</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Estética animal especializada</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Rações, petiscos, brinquedos, acessórios e higiene</li>
+                        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Atendimento no Centro de Horizontina</li>
+                    </ul>
+
+                    <div class="about-actions">
+                        <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Conheci%20a%20NEXOPET%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn btn-primary" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                            Agendar um horário
+                        </a>
+                        <a href="https://www.instagram.com/nexopet.np/" class="text-link" target="_blank" rel="noopener">
+                            <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+                            Seguir @nexopet.np
+                        </a>
+                    </div>
+
+                    <p class="tagline">“O elo entre você e seu melhor amigo.”<span>Frase da nossa loja</span></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="services-section" aria-labelledby="servicos-title">
             <div class="container">
-                <div class="section-header">
-                    <span class="sub">Dia a dia</span>
-                    <h2>Fotos do atendimento</h2>
-                    <p>Veja como cuidamos dos pets que passam por aqui.</p>
+                <div class="section-header" data-reveal>
+                    <span class="sub">Serviços</span>
+                    <h2 id="servicos-title">Cuidado completo, do banho à loja.</h2>
+                    <p>Estética animal especializada e tudo o que o seu pet precisa no dia a dia.</p>
+                </div>
+
+                <div class="service-grid">
+                    <article class="service-card" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-scissors"/></svg></div>
+                        <h3>Banho e tosa</h3>
+                        <p>Tradicional, personalizada ou terapêutica — o cuidado certo para cada pet.</p>
+                        <ul class="tag-list" aria-label="Tipos de banho e tosa">
+                            <li>Tradicional</li>
+                            <li>Personalizada</li>
+                            <li>Terapêutica</li>
+                        </ul>
+                        <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20banho%20e%20tosa%20da%20NEXOPET." class="service-link" target="_blank" rel="noopener">
+                            Agendar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-sparkles"/></svg></div>
+                        <h3>Estética animal</h3>
+                        <p>Estética animal especializada, com atenção ao conforto e ao jeito de cada pet.</p>
+                        <ul class="tag-list" aria-label="Especialidade">
+                            <li>Estética especializada</li>
+                        </ul>
+                        <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20os%20servi%C3%A7os%20de%20banho%20e%20tosa%20da%20NEXOPET." class="service-link" target="_blank" rel="noopener">
+                            Falar no WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                        </a>
+                    </article>
+
+                    <article class="service-card" data-reveal>
+                        <div class="icon-circle"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></div>
+                        <h3>Pet shop</h3>
+                        <p>Rações, petiscos, brinquedos, acessórios e higiene em um só lugar.</p>
+                        <ul class="tag-list" aria-label="Categorias da loja">
+                            <li>Rações</li>
+                            <li>Petiscos</li>
+                            <li>Brinquedos</li>
+                            <li>Acessórios</li>
+                            <li>Higiene</li>
+                        </ul>
+                        <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20produtos%20dispon%C3%ADveis%20na%20NEXOPET." class="service-link" target="_blank" rel="noopener">
+                            Consultar produtos <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                        </a>
+                    </article>
+                </div>
+
+                <div class="service-cta" data-reveal>
+                    <div>
+                        <strong>Ficou com dúvida sobre qual serviço escolher?</strong>
+                        <p>Fale com a gente pelo WhatsApp — atendemos de segunda a sábado.</p>
+                    </div>
+                    <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20NEXOPET." class="btn btn-primary" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Falar no WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="produtos" class="products-section" aria-labelledby="produtos-title">
+            <div class="container products-grid">
+                <div class="products-content" data-reveal>
+                    <span class="sub">Na loja</span>
+                    <h2 id="produtos-title">Tudo para o dia a dia do seu pet.</h2>
+                    <p>Alimentação, saúde e acessórios em um só lugar. Consulte a disponibilidade pelo WhatsApp.</p>
+                    <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20os%20produtos%20dispon%C3%ADveis%20na%20NEXOPET." class="btn btn-primary" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                        Consultar produtos
+                    </a>
+                </div>
+
+                <ul class="product-grid" role="list" data-reveal>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-package"/></svg><span>Rações</span></li>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-bone"/></svg><span>Petiscos</span></li>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-ball"/></svg><span>Brinquedos</span></li>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-tag"/></svg><span>Acessórios</span></li>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-droplet"/></svg><span>Higiene</span></li>
+                    <li class="product-item"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg><span>Saúde</span></li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="galeria" class="gallery-section" aria-labelledby="galeria-title">
+            <div class="container">
+                <div class="section-header split" data-reveal>
+                    <div>
+                        <span class="sub">Dia a dia</span>
+                        <h2 id="galeria-title">Fotos reais da NEXOPET</h2>
+                        <p>Pets atendidos, tosas e o nosso espaço — direto do perfil da NEXOPET no Google.</p>
+                    </div>
+                    <a href="https://www.google.com/maps?cid=3205705850624771484" class="text-link" target="_blank" rel="noopener">
+                        Ver mais fotos <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
                 </div>
 
                 <div class="gallery-grid">
-                    <div class="gallery-item">
-                        <img src="assets/pet1.jpg" alt="Ambiente da NEXOPET" loading="lazy" width="400" height="280">
-                        <div class="overlay"><span>Loja física</span></div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/pet2.jpg" alt="Cuidados com pet" loading="lazy" width="400" height="280">
-                        <div class="overlay"><span>Estética pet</span></div>
-                    </div>
-                    <div class="gallery-item large">
-                        <img src="assets/pet3.jpg" alt="Pet feliz na NEXOPET" loading="lazy" width="800" height="560">
-                        <div class="overlay"><span>Carinho e respeito</span></div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/pet4.jpg" alt="Detalhes do pet shop" loading="lazy" width="400" height="280">
-                        <div class="overlay"><span>Detalhes</span></div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="assets/pet5.jpg" alt="Produtos e acessórios" loading="lazy" width="400" height="280">
-                        <div class="overlay"><span>Produtos</span></div>
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <figure class="gallery-item large" data-reveal>
+                        <img src="assets/gallery-tosa.webp"
+                             srcset="assets/gallery-tosa-640.webp 640w, assets/gallery-tosa.webp 900w"
+                             sizes="(max-width: 1024px) 100vw, 50vw"
+                             alt="Cachorro de pelo longo, branco e marrom, com laço na cabeça, depois da tosa na NEXOPET"
+                             width="900" height="1200" loading="lazy" decoding="async">
+                        <figcaption class="gallery-caption"><span>Tosa e estética</span></figcaption>
+                    </figure>
 
-        <!-- Serviços -->
-        <section id="servicos" class="services-section">
-            <div class="container">
-                <div class="service-card-main">
-                    <div class="service-info">
-                        <h2>Nossos serviços</h2>
-                        <p>Banho, tosa e cuidados que vão além do básico.</p>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="assets/gallery-banho.webp"
+                             srcset="assets/gallery-banho-640.webp 640w, assets/gallery-banho.webp 900w"
+                             sizes="(max-width: 1024px) 50vw, 25vw"
+                             alt="Filhote de pelo claro com laço na cabeça após banho e tosa na NEXOPET"
+                             width="900" height="1200" loading="lazy" decoding="async">
+                        <figcaption class="gallery-caption"><span>Banho e tosa</span></figcaption>
+                    </figure>
 
-                        <ul class="service-list">
-                            <li><i data-lucide="check"></i> Banho com hidratação</li>
-                            <li><i data-lucide="check"></i> Tosa na máquina e tesoura</li>
-                            <li><i data-lucide="check"></i> Tosa higiênica e corte de unhas</li>
-                            <li><i data-lucide="check"></i> Limpeza de ouvidos</li>
-                            <li><i data-lucide="check"></i> Consultoria em nutrição</li>
-                        </ul>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="assets/gallery-gato.webp"
+                             srcset="assets/gallery-gato-640.webp 640w, assets/gallery-gato.webp 900w"
+                             sizes="(max-width: 1024px) 50vw, 25vw"
+                             alt="Gato branco de coleira vermelha atendido na NEXOPET"
+                             width="900" height="1200" loading="lazy" decoding="async">
+                        <figcaption class="gallery-caption"><span>Nossos clientes</span></figcaption>
+                    </figure>
 
-                        <a href="https://wa.me/555597168822" class="btn btn-primary">Fazer um orçamento</a>
-                    </div>
-                    <div class="service-image">
-                        <img src="assets/pet2.jpg" alt="Serviços NEXOPET" loading="lazy" width="600" height="400">
-                    </div>
-                </div>
-            </div>
-        </section>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="assets/gallery-atendimento.webp"
+                             srcset="assets/gallery-atendimento-640.webp 640w, assets/gallery-atendimento.webp 900w"
+                             sizes="(max-width: 1024px) 50vw, 25vw"
+                             alt="Cachorro pequeno de pelo claro com bandana verde após o atendimento na NEXOPET"
+                             width="900" height="1200" loading="lazy" decoding="async">
+                        <figcaption class="gallery-caption"><span>Atendimento</span></figcaption>
+                    </figure>
 
-        <!-- Depoimento -->
-        <section class="testimonials">
-            <div class="container">
-                <div class="testimonial-slider">
-                    <figure class="testimonial-item">
-                        <blockquote>“Atendimento, ambiente, serviços, profissionais… tudo em alto nível. Recomendo muito!”</blockquote>
-                        <figcaption>— Avaliação no Google</figcaption>
+                    <figure class="gallery-item" data-reveal>
+                        <img src="assets/gallery-produtos.webp"
+                             srcset="assets/gallery-produtos-640.webp 560w, assets/gallery-produtos.webp 800w"
+                             sizes="(max-width: 1024px) 50vw, 25vw"
+                             alt="Pacote de ração Biobnatural e filhote marrom na área externa da NEXOPET"
+                             width="800" height="1066" loading="lazy" decoding="async">
+                        <figcaption class="gallery-caption"><span>Ração e filhote</span></figcaption>
                     </figure>
                 </div>
             </div>
         </section>
 
-        <!-- Unidade -->
-        <section id="unidade" class="location-section">
-            <div class="container location-grid">
-                <div class="map-box">
-                    <iframe
-                        src="https://www.google.com/maps?q=Av.+Tucunduva,+583,+Horizontina+-+RS&output=embed"
-                        title="Mapa NEXOPET"
-                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-                </div>
-                <div class="location-details">
-                    <h2>Onde estamos</h2>
-                    <p>Estamos no centro de Horizontina, prontos para receber você e seu pet.</p>
-
-                    <div class="info-group">
-                        <i data-lucide="map-pin"></i>
-                        <div>
-                            <strong>Endereço</strong>
-                            <p>Av. Tucunduva, 583 - Sl 1 - Centro<br>Horizontina - RS, 98920-000</p>
-                        </div>
+        <section id="avaliacoes" class="testimonials" aria-labelledby="avaliacoes-title">
+            <div class="container">
+                <div class="testimonials-head" data-reveal>
+                    <div class="section-header">
+                        <span class="sub">Avaliações</span>
+                        <h2 id="avaliacoes-title">5,0 no Google, com 15 avaliações.</h2>
+                        <p>O que tutores de Horizontina dizem sobre a NEXOPET.</p>
                     </div>
-
-                    <div class="info-group">
-                        <i data-lucide="clock"></i>
-                        <div>
-                            <strong>Horários</strong>
-                            <p>Seg a sex: 07:45 às 12:00 e 13:15 às 18:00<br>Sáb: 07:45 às 12:00</p>
-                        </div>
-                    </div>
-
-                    <a href="https://www.google.com/maps/search/?api=1&query=Av.+Tucunduva,+583,+Horizontina+-+RS" target="_blank" rel="noopener" class="btn btn-secondary">
-                        Abrir no Google Maps
+                    <a href="https://www.google.com/maps?cid=3205705850624771484" class="btn btn-secondary" target="_blank" rel="noopener">
+                        Ver no Google <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
                     </a>
                 </div>
+
+                <div class="testimonial-grid">
+                    <figure class="testimonial-card" data-reveal>
+                        <div class="stars" role="img" aria-label="5 de 5 estrelas">
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                        </div>
+                        <blockquote><p>“Atendimento, ambiente, serviços, profissionais… tudo em alto nível.”</p></blockquote>
+                        <figcaption><strong>Maiara</strong><span>Avaliação no Google</span></figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card" data-reveal>
+                        <div class="stars" role="img" aria-label="5 de 5 estrelas">
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                        </div>
+                        <blockquote><p>“Muito bom atendimento, e ótimo banho e tosa 👏🏻👏🏻👏🏻👏🏻”</p></blockquote>
+                        <figcaption><strong>Victor Xavier</strong><span>Avaliação no Google</span></figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card" data-reveal>
+                        <div class="stars" role="img" aria-label="5 de 5 estrelas">
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                            <svg class="icon" aria-hidden="true"><use href="#i-star"/></svg>
+                        </div>
+                        <blockquote><p>“Lugar incrível, os responsáveis tem todo respeito e cuidado com os pets.”</p></blockquote>
+                        <figcaption><strong>Eduardo Greuel</strong><span>Avaliação no Google</span></figcaption>
+                    </figure>
+                </div>
+
+                <div class="review-cta" data-reveal>
+                    <div>
+                        <strong>Já conhece a NEXOPET?</strong>
+                        <p>Sua avaliação ajuda outros tutores a encontrar a loja.</p>
+                    </div>
+                    <a href="https://www.google.com/maps?cid=3205705850624771484" class="btn btn-primary" target="_blank" rel="noopener">
+                        Avaliar no Google <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="unidade" class="location-section" aria-labelledby="unidade-title">
+            <div class="container">
+                <div class="section-header" data-reveal>
+                    <span class="sub">Onde estamos</span>
+                    <h2 id="unidade-title">No Centro de Horizontina.</h2>
+                    <p>Av. Tucunduva, 583 — loja e atendimento no mesmo lugar.</p>
+                </div>
+
+                <div class="location-grid">
+                    <div class="map-box" data-reveal>
+                        <iframe
+                            src="https://www.google.com/maps?q=Av.+Tucunduva,+583,+Horizontina+-+RS&amp;hl=pt-BR&amp;output=embed"
+                            title="Mapa da NEXOPET na Av. Tucunduva, 583, Centro de Horizontina"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="location-details" data-reveal>
+                        <div class="info-group">
+                            <div class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></div>
+                            <div>
+                                <strong>Endereço</strong>
+                                <p>Av. Tucunduva, 583, Sl 1 — Centro<br>Horizontina — RS, 98920-000</p>
+                                <a class="text-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Tucunduva%2C+583%2C+Horizontina+-+RS" target="_blank" rel="noopener">
+                                    Como chegar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="info-group">
+                            <div class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></div>
+                            <div>
+                                <strong>Horários</strong>
+                                <table class="hours-table" aria-label="Horários de atendimento">
+                                    <tbody>
+                                        <tr data-weekdays="1,2,3,4,5">
+                                            <th scope="row">Segunda a sexta</th>
+                                            <td>07:45 – 12:00 <span class="hours-sep">·</span> 13:15 – 18:00</td>
+                                        </tr>
+                                        <tr data-weekdays="6">
+                                            <th scope="row">Sábado</th>
+                                            <td>07:45 – 12:00</td>
+                                        </tr>
+                                        <tr data-weekdays="0">
+                                            <th scope="row">Domingo</th>
+                                            <td class="closed">Fechado</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <div class="info-group">
+                            <div class="info-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></div>
+                            <div>
+                                <strong>Contato</strong>
+                                <p><a href="tel:+5555997168822">(55) 99716-8822</a> · <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20NEXOPET." target="_blank" rel="noopener">WhatsApp</a><br>
+                                <a href="mailto:nexopet2018@gmail.com">nexopet2018@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="location-actions">
+                            <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEXOPET%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio." class="btn btn-primary" target="_blank" rel="noopener">
+                                <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                                Agendar pelo WhatsApp
+                            </a>
+                            <a href="tel:+5555997168822" class="btn btn-secondary">
+                                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                                Ligar agora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="instagram-section" aria-labelledby="instagram-title">
+            <svg class="instagram-paw" aria-hidden="true"><use href="#i-paw"/></svg>
+            <div class="container instagram-inner" data-reveal>
+                <div>
+                    <span class="sub">Instagram</span>
+                    <h2 id="instagram-title">Siga o dia a dia da NEXOPET.</h2>
+                    <p>Tosas, banhos, pets e novidades da loja no <strong>@nexopet.np</strong>.</p>
+                </div>
+                <a href="https://www.instagram.com/nexopet.np/" class="btn btn-primary" target="_blank" rel="noopener">
+                    <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
+                    Seguir no Instagram
+                </a>
             </div>
         </section>
     </main>
@@ -248,46 +651,61 @@
     <footer class="main-footer">
         <div class="container footer-content">
             <div class="footer-brand">
-                <h2>NEXOPET</h2>
-                <p>O padrão de cuidado que seu pet merece.</p>
+                <a href="#inicio" class="brand brand-footer" aria-label="NEXOPET Pet Shop — início">
+                    <img src="assets/logo.jpg" alt="" class="brand-logo" width="40" height="40">
+                    <span class="brand-name">
+                        <span class="brand-title">NEXOPET</span>
+                        <span class="brand-sub">Pet shop</span>
+                    </span>
+                </a>
+                <p class="footer-tagline">“O elo entre você e seu melhor amigo.”</p>
+                <p class="footer-about">Pet shop e estética animal no Centro de Horizontina.</p>
                 <div class="social-links">
-                    <a href="https://instagram.com/nexopet.np" aria-label="Instagram" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    <a href="https://www.instagram.com/nexopet.np/" aria-label="Instagram da NEXOPET" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg>
                     </a>
-                    <a href="https://facebook.com/nexopet" aria-label="Facebook" target="_blank" rel="noopener">
-                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    <a href="https://www.facebook.com/nexopet/" aria-label="Facebook da NEXOPET" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg>
                     </a>
-                    <a href="https://wa.me/555597168822" aria-label="WhatsApp" target="_blank" rel="noopener">
-                        <i data-lucide="message-circle"></i>
+                    <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20NEXOPET." aria-label="WhatsApp da NEXOPET" target="_blank" rel="noopener">
+                        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
                     </a>
                 </div>
             </div>
-            <div class="footer-links">
-                <h4>Links</h4>
-                <a href="#inicio">Início</a>
-                <a href="#servicos">Serviços</a>
-                <a href="#galeria">Galeria</a>
-                <a href="#unidade">Onde estamos</a>
+
+            <div class="footer-col">
+                <h3>Endereço</h3>
+                <p>Av. Tucunduva, 583, Sl 1<br>Centro — Horizontina, RS<br>CEP 98920-000</p>
+                <a class="footer-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Av.+Tucunduva%2C+583%2C+Horizontina+-+RS" target="_blank" rel="noopener">
+                    Como chegar <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg>
+                </a>
             </div>
-            <div class="footer-contact">
-                <h4>Contato</h4>
-                <p>(55) 99716-8822</p>
-                <p>nexopet2018@gmail.com</p>
+
+            <div class="footer-col">
+                <h3>Horários</h3>
+                <p>Seg a sex<br>07:45–12:00 · 13:15–18:00</p>
+                <p>Sábado<br>07:45–12:00</p>
+                <p>Domingo<br>Fechado</p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contato</h3>
+                <a href="tel:+5555997168822">(55) 99716-8822</a>
+                <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20NEXOPET." target="_blank" rel="noopener">WhatsApp</a>
+                <a href="mailto:nexopet2018@gmail.com">nexopet2018@gmail.com</a>
+                <a href="https://www.instagram.com/nexopet.np/" target="_blank" rel="noopener">@nexopet.np</a>
             </div>
         </div>
-        <div class="footer-bottom container">
-            <p>&copy; 2026 NEXOPET Pet Shop · CNPJ 62.357.891/0001-95</p>
+
+        <div class="container footer-bottom">
+            <p>&copy; <span id="year">2026</span> NEXOPET Pet Shop · CNPJ 62.357.891/0001-95</p>
+            <a href="privacidade.html">Política de privacidade</a>
         </div>
     </footer>
 
-    <!-- WhatsApp Floating -->
-    <a href="https://wa.me/555597168822" class="whatsapp-btn" aria-label="Agendar pelo WhatsApp">
-        <i data-lucide="message-circle"></i>
+    <a href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20NEXOPET." class="whatsapp-btn" target="_blank" rel="noopener" aria-label="Agendar pelo WhatsApp">
+        <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
     </a>
-
-    <script src="script.js"></script>
-    <script>
-        lucide.createIcons({ attrs: { width: 18, height: 18, 'stroke-width': 1.5 } });
-    </script>
+    <script src="script.js?v=2" defer></script>
 </body>
 </html>

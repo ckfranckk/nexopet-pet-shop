@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página não encontrada | NEXOPET Pet Shop</title>
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#eb5d1b">
+    <link rel="icon" href="/nexopet-pet-shop/assets/favicon.ico" sizes="any">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f7f4ee;
+            --surface: #fdfbf7;
+            --text: #1f1b16;
+            --text-secondary: #5e554a;
+            --text-muted: #6a6156;
+            --accent: #eb5d1b;
+            --accent-dark: #b3470f;
+            --hairline: rgba(31, 27, 22, 0.1);
+            --shadow: 0 24px 60px rgba(31, 27, 22, 0.13);
+            --sans: 'DM Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+            --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 0;
+            padding: 32px 20px;
+            background: var(--bg);
+            color: var(--text);
+            font-family: var(--sans);
+            text-align: center;
+            overflow-x: hidden;
+        }
+        .logo {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            box-shadow: 0 0 0 1px var(--hairline), var(--shadow);
+        }
+        .brand {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 40px;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .brand span {
+            display: flex;
+            flex-direction: column;
+            text-align: left;
+            line-height: 1;
+        }
+        .brand strong { font-size: 1.125rem; letter-spacing: 0.02em; }
+        .brand small { margin-top: 4px; color: var(--text-muted); font-size: 0.6875rem; letter-spacing: 0.09em; text-transform: uppercase; }
+        .code {
+            color: var(--accent);
+            font-family: var(--serif);
+            font-size: clamp(5rem, 18vw, 9rem);
+            line-height: 0.8;
+            letter-spacing: -0.04em;
+        }
+        h1 {
+            max-width: 560px;
+            margin: 20px 0 10px;
+            font-family: var(--serif);
+            font-size: clamp(2rem, 5vw, 3rem);
+            font-weight: 400;
+            line-height: 1.02;
+            letter-spacing: -0.02em;
+        }
+        p {
+            max-width: 460px;
+            color: var(--text-secondary);
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 28px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 46px;
+            padding: 11px 20px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            font-size: 0.9375rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: background 180ms ease, border-color 180ms ease;
+        }
+        .btn-primary { background: var(--accent); color: var(--text); }
+        .btn-primary:hover { background: #d95416; }
+        .btn-secondary { background: var(--surface); color: var(--text); border-color: var(--hairline); }
+        .btn-secondary:hover { background: #efe9df; }
+        .footer {
+            margin-top: 48px;
+            color: var(--text-muted);
+            font-size: 0.8125rem;
+            line-height: 1.6;
+        }
+        .footer a { color: var(--accent-dark); text-decoration: none; font-weight: 500; }
+        .footer a:hover { text-decoration: underline; }
+        :focus-visible { outline: 2px solid var(--accent-dark); outline-offset: 3px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <a class="brand" href="/nexopet-pet-shop/" aria-label="NEXOPET Pet Shop — início">
+        <img class="logo" src="/nexopet-pet-shop/assets/logo.jpg" alt="" width="64" height="64">
+        <span><strong>NEXOPET</strong><small>Pet shop</small></span>
+    </a>
+
+    <div class="code" aria-hidden="true">404</div>
+    <h1>Essa página saiu para passear.</h1>
+    <p>Não encontramos o endereço que você procurava. Volte ao início ou fale com a NEXOPET pelo WhatsApp.</p>
+
+    <div class="actions">
+        <a class="btn btn-primary" href="/nexopet-pet-shop/">Voltar ao início</a>
+        <a class="btn btn-secondary" href="https://wa.me/5555997168822?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20NEXOPET." target="_blank" rel="noopener">Falar no WhatsApp</a>
+    </div>
+
+    <p class="footer">
+        Av. Tucunduva, 583 — Centro · Horizontina, RS<br>
+        <a href="tel:+5555997168822">(55) 99716-8822</a>
+    </p>
+</body>
+</html>
