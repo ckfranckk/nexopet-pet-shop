@@ -320,7 +320,6 @@ img { display: block; max-width: 100%; height: auto; }
 .main-photo-wrapper {
     position: relative;
     border-radius: var(--r-panel);
-    overflow: hidden;
     box-shadow: var(--shadow-md);
     background: var(--surface);
 }
@@ -330,6 +329,8 @@ img { display: block; max-width: 100%; height: auto; }
     aspect-ratio: 4 / 5;
     object-fit: cover;
     display: block;
+    border-radius: var(--r-panel);
+    overflow: hidden;
 }
 
 .floating-card {
