@@ -67,6 +67,7 @@ As 7 fotos do site foram obtidas do **perfil oficial da NEXOPET no Google Busine
 - **Horários e status:** atualize **os dois lugares** — a tabela em `index.html` (`data-weekdays`) e o objeto `businessHours` em `script.js`. O status é calculado no fuso `America/Sao_Paulo`.
 - **WhatsApp, endereço e textos:** edite `index.html`.
 - **Cores e tipografia:** variáveis no `:root` de `styles.css`.
+- **CSS e JavaScript:** ao alterar `styles.css` ou `script.js`, troque `?v=3` por `?v=4` (ou o próximo número) em `index.html` e `privacidade.html` para evitar cache antigo no navegador.
 - **Fotos:** substitua os arquivos em `assets/` mantendo os mesmos nomes (e as versões `-640.webp`).
 
 ## Como visualizar localmente
